@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00acee,100:6a11cb&height=180&section=header&text=Hi%20there%2C%20I'm%20Satyapriya%20%F0%9F%91%8B&fontSize=36&fontColor=ffffff" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff758c,100:ff9a5a&height=220&section=header&text=Satyapriya%20Sinha&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20%7C%20DSA%20%7C%20Learning%20Every%20Day&descSize=18&descAlignY=60" alt="banner" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00ACEE&center=true&vCenter=true&width=500&lines=Python+Learner+%F0%9F%90%8D;DSA+Enthusiast;Building+one+project+at+a+time+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 ![Visitor count](https://komarev.com/ghpvc/?username=riyaworkk&label=Profile%20views&color=00acee&style=flat)
 
