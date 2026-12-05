@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff758c,100:ff9a5a&height=220&section=header&text=Satyapriya%20Sinha&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20%7C%20DSA%20%7C%20Learning%20Every%20Day&descSize=18&descAlignY=60" alt="banner" />
+<!-- Banner wallpaper: fr0st-xyz/wallz (credit to the original artists) -->
+<img src="https://wsrv.nl/?url=raw.githubusercontent.com/fr0st-xyz/wallz/refs/heads/readme-preview-walls/Catppuccin%2520Mocha/01.%2520Catppuccin%2520Mocha.png&w=1000&h=260&fit=cover&a=center" alt="banner" width="100%" />
+
+<h1>Hi there, I'm Satyapriya 👋</h1>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00ACEE&center=true&vCenter=true&width=500&lines=Python+Learner+%F0%9F%90%8D;DSA+Enthusiast;Building+one+project+at+a+time+%F0%9F%9A%80)](https://git.io/typing-svg)
 
