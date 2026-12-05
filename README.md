@@ -5,7 +5,7 @@
 
 <h1>Hi there, I'm Satyapriya 👋</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00ACEE&center=true&vCenter=true&width=500&lines=Building+one+project+at+a+time+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00ACEE&center=true&vCenter=true&width=500&lines=Enthsiastic+to+learn+and+explore+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 ![Visitor count](https://komarev.com/ghpvc/?username=riyaworkk&label=Profile%20views&color=00acee&style=flat)
 
